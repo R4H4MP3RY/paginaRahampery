@@ -11,15 +11,16 @@ const supabaseWs = supabaseUrl.replace(/^https:/, "wss:");
 // CSP estática (sin nonces) para que las páginas sigan generándose de forma
 // estática: mejor rendimiento y SEO. Next necesita 'unsafe-inline' en scripts
 // para hidratar sin nonces.
+// connect.facebook.net y www.facebook.com: píxel de Meta (src/components/meta-pixel.tsx).
 const csp = [
   "default-src 'self'",
   // En desarrollo, Vercel Analytics/Speed Insights cargan sus scripts de depuración desde va.vercel-scripts.com;
   // en producción se sirven desde el propio dominio (/_vercel/...).
-  `script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com${isDev ? " 'unsafe-eval' https://va.vercel-scripts.com" : ""}`,
+  `script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://connect.facebook.net${isDev ? " 'unsafe-eval' https://va.vercel-scripts.com" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' blob: data: ${supabaseUrl}`.trim(),
+  `img-src 'self' blob: data: https://www.facebook.com ${supabaseUrl}`.trim(),
   "font-src 'self'",
-  `connect-src 'self' ${supabaseUrl} ${supabaseWs}`.trim(),
+  `connect-src 'self' https://connect.facebook.net https://www.facebook.com ${supabaseUrl} ${supabaseWs}`.trim(),
   "frame-src https://challenges.cloudflare.com",
   "object-src 'none'",
   "base-uri 'self'",

@@ -61,7 +61,8 @@ export default function AvisoDePrivacidad() {
         <section>
           <h2>Transferencias</h2>
           <p>
-            Tus datos podrán compartirse con las aseguradoras necesarias para cotizar o emitir tu póliza. No vendemos ni
+            Tus datos podrán compartirse con las aseguradoras necesarias para cotizar o emitir tu póliza. Meta recibe los
+            datos de navegación descritos en la sección de cookies y tecnologías similares. No vendemos ni
             compartimos tus datos con terceros para fines distintos a los descritos.
           </p>
         </section>
@@ -82,7 +83,7 @@ export default function AvisoDePrivacidad() {
         <section>
           <h2>Cookies y tecnologías similares</h2>
           <p>
-            Este sitio usa únicamente las cookies necesarias para su funcionamiento y para protegerlo contra spam
+            Este sitio usa las cookies necesarias para su funcionamiento y para protegerlo contra spam
             (Cloudflare Turnstile).
           </p>
           <p>
@@ -95,11 +96,17 @@ export default function AvisoDePrivacidad() {
             que obtienen estadísticas agregadas y anónimas (páginas visitadas, país, tipo de dispositivo y velocidad de
             carga) sin usar cookies ni identificarte personalmente.
           </p>
+          <p>
+            También utilizamos el píxel de Meta (Facebook e Instagram) para medir los resultados de nuestra publicidad y
+            mostrarte anuncios relevantes. Usa cookies y comparte con Meta datos de tu navegación, como las páginas que
+            visitas, tu dirección IP y tu tipo de dispositivo. Puedes evitarlo bloqueando las cookies en tu navegador o
+            ajustando tus preferencias de anuncios en Facebook.
+          </p>
         </section>
 
         <section>
           <h2>Cambios al aviso</h2>
-          <p>Cualquier cambio a este aviso se publicará en esta página. Última actualización: octubre de 2026.</p>
+          <p>Cualquier cambio a este aviso se publicará en esta página. Última actualización: diciembre de 2026.</p>
         </section>
       </article>
     </>
